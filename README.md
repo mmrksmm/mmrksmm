@@ -8,6 +8,6 @@ Hi, I'm Iana. I make web apps and visual novels.
 
 **[Waldeck House](https://github.com/mmrksmm/waldeckhouse)** is a gothic visual novel, my final project for CS50x. [Watch the video](https://youtu.be/VJfnzklHOJg)
 
-**[MIHA Messenger](https://github.com/mmrksmm/mihamessenger)** is a visual novel that takes place inside a messenger app.
+**[MIHA Messenger](https://github.com/mmrksmm/mihamessenger)** is a visual novel that takes place inside a messenger app. The script is by yanepoel and кшктркс.
 
-I come up with the ideas and design the products myself, and AI assistants help me with the code.
+I come up with the ideas and design the products, and AI assistants help me with the code.
