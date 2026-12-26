@@ -4,6 +4,8 @@ Hi, I'm Iana. I make web apps and visual novels.
 
 **[Halfway](https://github.com/mmrksmm/Halfway)** helps people who lost words after a stroke. They tap a word or two and choose a whole sentence, which is read aloud. [Open it](https://mmrksmm.github.io/Halfway/)
 
+**[Bùbù](https://github.com/mmrksmm/bubu)** teaches Chinese words in traditional characters. Each word goes through five steps, and the last one is writing it stroke by stroke. [Open it](https://mmrksmm.github.io/bubu/) (in Russian)
+
 **[Tamga](https://github.com/mmrksmm/tamga)** is a site and a Telegram bot where students practise Bashkir and build a database of checked translations along the way. Made with Sofya Grosheva at an all-Russian hackathon, where it took third place.
 
 **[Waldeck House](https://github.com/mmrksmm/waldeckhouse)** is a gothic visual novel, my final project for CS50x. [Watch the video](https://youtu.be/VJfnzklHOJg)
